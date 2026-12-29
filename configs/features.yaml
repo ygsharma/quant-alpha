@@ -1,0 +1,14 @@
+features:
+  - momentum_20d
+  - momentum_60d
+  - reversal_5d
+  - volatility_20d
+  - liquidity_20d
+  - volume_ratio
+  - ma_deviation
+
+normalization:
+  enabled: true
+
+labels:
+  horizon: 5
