@@ -1,0 +1,67 @@
+start_date: "2015-01-01"
+end_date: "2026-01-01"
+
+symbols:
+  # Technology
+  - AAPL
+  - MSFT
+  - NVDA
+  - AMD
+  - INTC
+  - ORCL
+  - IBM
+  - CSCO
+  - QCOM
+  - AVGO
+
+  # Communication and consumer discretionary
+  - GOOGL
+  - META
+  - NFLX
+  - DIS
+  - AMZN
+  - TSLA
+  - HD
+  - MCD
+  - NKE
+  - SBUX
+
+  # Financials
+  - JPM
+  - BAC
+  - GS
+  - MS
+  - WFC
+  - C
+  - V
+  - MA
+
+  # Healthcare
+  - UNH
+  - JNJ
+  - PFE
+  - MRK
+  - ABBV
+  - AMGN
+
+  # Consumer staples
+  - PG
+  - KO
+  - PEP
+  - WMT
+  - COST
+  - CL
+
+  # Energy
+  - XOM
+  - CVX
+  - COP
+  - SLB
+
+  # Industrials
+  - CAT
+  - DE
+  - HON
+  - UPS
+  - UNP
+  - LMT

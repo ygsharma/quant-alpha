@@ -1,0 +1,19 @@
+# Market data
+data/raw/*
+data/processed/*
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Development tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
