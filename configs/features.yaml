@@ -12,3 +12,8 @@ normalization:
 
 labels:
   horizon: 5
+  horizons:
+    - 1
+    - 5
+    - 10
+    - 20

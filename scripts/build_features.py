@@ -35,7 +35,10 @@ def main() -> None:
     df = FactorEngine().compute(df)
 
     # 3. Generate labels before removing any rows
-    df = LabelGenerator(horizon).generate(df)
+    horizons: list[int] = config["labels"]["horizons"]
+
+    for h in horizons:
+        df = LabelGenerator(h).generate(df)
 
     # 4. Remove invalid or unavailable features
     df[features] = df[features].replace(
