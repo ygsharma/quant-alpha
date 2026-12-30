@@ -20,10 +20,23 @@ class DataLoader:
 
     def load(self) -> pd.DataFrame:
         if not self.path.exists():
-            raise FileNotFoundError(f"Market data not found: {self.path}")
+            raise FileNotFoundError(f"Data not found: {self.path}")
 
         df = pd.read_parquet(self.path)
 
-        df["date"] = pd.to_datetime(df["date"])
+        date_columns = [
+            "date",
+            "signal_date",
+            "execution_date",
+        ]
 
-        return df.sort_values(["date", "symbol"]).reset_index(drop=True)
+        for column in date_columns:
+            if column in df.columns:
+                df[column] = pd.to_datetime(df[column])
+
+        if "execution_date" in df.columns:
+            df = df.sort_values(["execution_date", "symbol"])
+        elif "date" in df.columns:
+            df = df.sort_values(["date", "symbol"])
+
+        return df.reset_index(drop=True)

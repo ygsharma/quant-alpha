@@ -1,0 +1,13 @@
+portfolio:
+  long_fraction: 0.20
+  short_fraction: 0.20
+  gross_exposure: 1.0
+  min_assets: 10
+
+rebalancing:
+  frequency: "W-FRI"
+
+research:
+  start_date: "2022-01-01"
+  end_date: "2023-12-31"
+  signal_column: alpha
