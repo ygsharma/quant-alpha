@@ -35,8 +35,16 @@ class DataLoader:
                 df[column] = pd.to_datetime(df[column])
 
         if "execution_date" in df.columns:
-            df = df.sort_values(["execution_date", "symbol"])
+            sort_columns = ["execution_date"]
         elif "date" in df.columns:
-            df = df.sort_values(["date", "symbol"])
+            sort_columns = ["date"]
+        else:
+            sort_columns = []
+
+        if "symbol" in df.columns:
+            sort_columns.append("symbol")
+
+        if sort_columns:
+            df = df.sort_values(sort_columns)
 
         return df.reset_index(drop=True)

@@ -1,0 +1,8 @@
+backtest:
+  initial_capital: 100000.0
+  transaction_cost_bps: 10.0
+  liquidate_at_end: true
+
+research:
+  start_date: "2022-01-01"
+  end_date: "2023-12-31"
