@@ -8,10 +8,12 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "lightgbm",
     "numpy>=2.6.0",
     "pandas>=3.1.2",
     "pyarrow>=27.0.0",
     "pyyaml>=6.0.5",
+    "scikit-learn",
     "scipy>=1.18.1",
     "yfinance>=1.9.0",
 ]
@@ -54,3 +56,7 @@ ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[[tool.mypy.overrides]]
+module = ["sklearn", "sklearn.*"]
+ignore_missing_imports = true
